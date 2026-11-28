@@ -17,11 +17,11 @@ export const Training: React.FC = () => {
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center md:text-left mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0D1421] border border-[rgba(148,163,184,0.14)] text-[#9475F5] text-xs font-mono mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#9475F5] animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0D1421] border border-[rgba(148,163,184,0.18)] text-[#9475F5] text-xs font-mono mb-4 hover:border-[#9475F5] hover:shadow-[0_0_18px_rgba(148,117,245,0.45)] transition-all cursor-default">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#9475F5] shadow-[0_0_8px_#9475F5] animate-pulse" />
             06. TRAINING
           </div>
-          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold text-[#F5F7FF] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold text-[#F5F7FF] tracking-tight hover:drop-shadow-[0_0_20px_rgba(148,117,245,0.35)] transition-all">
             Professional Training
           </h2>
           <p className="mt-2 text-base text-[#9AA8BC] max-w-2xl">
@@ -29,25 +29,25 @@ export const Training: React.FC = () => {
           </p>
         </div>
 
-        {/* Training Showcase Card */}
+        {/* Training Showcase Card with Neon Purple / Blue Lighting */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="rounded-3xl p-6 sm:p-10 bg-[#111B2B] border border-[rgba(148,163,184,0.14)] shadow-2xl relative overflow-hidden"
+          className="group rounded-3xl p-6 sm:p-10 bg-[#111B2B] border border-[rgba(148,163,184,0.18)] hover:border-[#9475F5]/70 shadow-2xl hover:shadow-[0_0_45px_rgba(148,117,245,0.35),0_0_90px_rgba(100,133,255,0.2)] transition-all duration-300 relative overflow-hidden"
         >
-          {/* Subtle Top Gradient Accent */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#6485FF] via-[#9475F5] to-[#36C5E8]" />
+          {/* Subtle Top Gradient Accent with Radiant Aura */}
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#6485FF] via-[#9475F5] to-[#36C5E8] shadow-[0_0_15px_rgba(148,117,245,0.8)]" />
 
           {/* Top Banner Row */}
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-8 border-b border-[rgba(148,163,184,0.14)]">
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono text-[#9475F5] mb-2">
-                <Terminal className="w-4 h-4" />
+              <div className="flex items-center gap-2 text-xs font-mono text-[#9475F5] mb-2 font-semibold">
+                <Terminal className="w-4 h-4 shadow-[0_0_6px_#9475F5]" />
                 <span>Training Institute: {trainingData.provider} • Noida</span>
               </div>
-              <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#F5F7FF]">
+              <h3 className="text-2xl sm:text-3xl font-heading font-black text-[#F5F7FF] group-hover:text-white transition-colors">
                 {trainingData.title}
               </h3>
               <div className="flex items-center gap-4 text-xs sm:text-sm text-[#9AA8BC] mt-2">
@@ -55,16 +55,16 @@ export const Training: React.FC = () => {
                   <MapPin className="w-3.5 h-3.5 text-[#9AA8BC]" />
                   {trainingData.location}
                 </span>
-                <span className="flex items-center gap-1.5 text-[#36C5E8] font-mono">
+                <span className="flex items-center gap-1.5 text-[#36C5E8] font-mono shadow-sm">
                   <Clock className="w-3.5 h-3.5" />
                   Active Enrollment
                 </span>
               </div>
             </div>
 
-            {/* Status Pill */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0D1421] border border-[#9475F5]/40 text-[#9475F5] text-xs font-mono font-semibold shadow-inner w-fit">
-              <span className="w-2 h-2 rounded-full bg-[#9475F5] animate-ping" />
+            {/* Status Pill with Pulsing Neon Aura */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0D1421] border border-[#9475F5]/50 hover:border-[#9475F5] text-[#9475F5] text-xs font-mono font-semibold shadow-[0_0_15px_rgba(148,117,245,0.4)] hover:shadow-[0_0_25px_rgba(148,117,245,0.7)] transition-all w-fit cursor-default">
+              <span className="w-2 h-2 rounded-full bg-[#9475F5] shadow-[0_0_8px_#9475F5] animate-ping" />
               <span>{trainingData.status}</span>
             </div>
           </div>
@@ -74,7 +74,7 @@ export const Training: React.FC = () => {
             {trainingData.description}
           </p>
 
-          {/* Verified Learning Areas */}
+          {/* Verified Learning Areas with Neon Card Hover */}
           {trainingData.learningAreas && trainingData.learningAreas.length > 0 && (
             <div className="mb-8">
               <h4 className="text-xs font-mono uppercase tracking-wider text-[#F5F7FF]/90 mb-4 flex items-center gap-2">
@@ -86,11 +86,11 @@ export const Training: React.FC = () => {
                 {trainingData.learningAreas.map((area, aIdx) => (
                   <div
                     key={aIdx}
-                    className="p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.14)] hover:border-[#9475F5]/40 transition-colors flex flex-col justify-between"
+                    className="p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#9475F5] hover:shadow-[0_0_25px_rgba(148,117,245,0.45),inset_0_0_10px_rgba(148,117,245,0.15)] hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between cursor-default"
                   >
                     <div>
                       <div className="flex items-center gap-2 text-xs font-semibold text-[#F5F7FF] mb-1.5">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shadow-[0_0_6px_rgba(16,185,129,0.8)] shrink-0" />
                         <span>{area.topic}</span>
                       </div>
                       <p className="text-xs text-[#9AA8BC] leading-relaxed">
@@ -103,7 +103,7 @@ export const Training: React.FC = () => {
             </div>
           )}
 
-          {/* Core Curriculum Modules */}
+          {/* Core Curriculum Modules with Neon Hover Glow */}
           <div className="mb-8">
             <h4 className="text-xs font-mono uppercase tracking-wider text-[#F5F7FF]/90 mb-3 flex items-center gap-2">
               <BookOpen className="w-4 h-4 text-[#36C5E8]" />
@@ -113,9 +113,9 @@ export const Training: React.FC = () => {
               {trainingData.modules.map((module, mIdx) => (
                 <div
                   key={mIdx}
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.14)] text-xs text-[#F5F7FF]/90"
+                  className="flex items-center gap-2.5 p-3 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#36C5E8] hover:text-white hover:shadow-[0_0_15px_rgba(54,197,232,0.45)] hover:scale-105 transition-all text-xs text-[#F5F7FF]/90 cursor-default"
                 >
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#36C5E8]" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#36C5E8] shadow-[0_0_6px_#36C5E8]" />
                   <span className="font-medium">{module}</span>
                 </div>
               ))}
@@ -123,8 +123,8 @@ export const Training: React.FC = () => {
           </div>
 
           {/* Transparency & Recruiter Note */}
-          <div className="p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.14)] flex items-start gap-3 text-xs text-[#9AA8BC]">
-            <ShieldCheck className="w-4 h-4 text-[#6485FF] shrink-0 mt-0.5" />
+          <div className="p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#6485FF] hover:shadow-[0_0_20px_rgba(100,133,255,0.35)] transition-all flex items-start gap-3 text-xs text-[#9AA8BC]">
+            <ShieldCheck className="w-4 h-4 text-[#6485FF] shadow-[0_0_8px_#6485FF] shrink-0 mt-0.5" />
             <div>
               <span className="font-semibold text-[#F5F7FF]">Recruiter Disclosure: </span>
               This professional track at DUCAT Noida is actively ongoing. It focuses on hands-on project creation, full-stack architectural design, and modern framework implementation to prepare for entry-level software engineering roles by April 2027.

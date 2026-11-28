@@ -28,9 +28,9 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="relative bg-[#080B12] border-t border-[rgba(148,163,184,0.14)] pt-16 pb-12 px-4 sm:px-6 lg:px-8 text-left overflow-hidden">
-      {/* Top subtle glow line */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-px bg-gradient-to-r from-transparent via-[#6485FF]/40 to-transparent" />
+    <footer className="relative bg-[#080B12] border-t border-[rgba(148,163,184,0.18)] pt-16 pb-12 px-4 sm:px-6 lg:px-8 text-left overflow-hidden">
+      {/* Top subtle glow line with vibrant neon gradient */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-px bg-gradient-to-r from-transparent via-[#6485FF] to-transparent shadow-[0_0_12px_#6485FF]" />
 
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[rgba(148,163,184,0.14)]">
@@ -39,13 +39,13 @@ export const Footer: React.FC = () => {
           <div className="md:col-span-6 flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-[#0D1421] to-[#111B2B] border border-[rgba(148,163,184,0.14)]">
+                <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-[#0D1421] to-[#111B2B] border border-[rgba(148,163,184,0.2)] hover:border-[#6485FF] hover:shadow-[0_0_20px_rgba(100,133,255,0.6)] transition-all">
                   <span className="font-heading font-black text-transparent bg-clip-text bg-gradient-to-r from-[#6485FF] to-[#36C5E8] text-sm">
                     GK
                   </span>
                 </div>
                 <div>
-                  <h3 className="font-heading font-black text-xl text-[#F5F7FF]">
+                  <h3 className="font-heading font-black text-xl text-[#F5F7FF] hover:drop-shadow-[0_0_10px_rgba(100,133,255,0.6)] transition-all">
                     {personalData.name}
                   </h3>
                   <p className="text-xs font-mono text-[#36C5E8]">
@@ -92,7 +92,7 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Quick Navigation Shortcuts */}
+          {/* Quick Navigation Shortcuts with Neon Dots on Hover */}
           <div className="md:col-span-4">
             <h4 className="text-xs font-mono uppercase tracking-wider text-[#F5F7FF] font-bold mb-4 flex items-center gap-2">
               <Terminal className="w-3.5 h-3.5 text-[#6485FF]" />
@@ -103,33 +103,33 @@ export const Footer: React.FC = () => {
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-[#9AA8BC] hover:text-[#F5F7FF] transition-colors py-1 flex items-center gap-1.5 group"
+                  className="text-[#9AA8BC] hover:text-white transition-colors py-1 flex items-center gap-2 group"
                 >
-                  <span className="w-1 h-1 rounded-full bg-[rgba(148,163,184,0.14)] group-hover:bg-[#36C5E8] transition-colors" />
-                  <span>{link.name}</span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-[rgba(148,163,184,0.3)] group-hover:bg-[#36C5E8] group-hover:shadow-[0_0_8px_#36C5E8] transition-all" />
+                  <span className="group-hover:drop-shadow-[0_0_8px_rgba(54,197,232,0.6)] transition-all">{link.name}</span>
                 </a>
               ))}
             </div>
           </div>
 
-          {/* Back to Top */}
+          {/* Back to Top with Neon Hover Aura */}
           <div className="md:col-span-2 flex flex-col justify-between items-start md:items-end">
             <div className="text-left md:text-right">
               <span className="text-xs font-mono text-[#9AA8BC]/60 block">
                 Target Role
               </span>
-              <span className="text-xs font-semibold text-emerald-400 font-mono">
+              <span className="text-xs font-semibold text-emerald-400 font-mono drop-shadow-[0_0_8px_rgba(16,185,129,0.5)]">
                 Software Engineer (2027)
               </span>
             </div>
             <button
               type="button"
               onClick={scrollToTop}
-              className="mt-4 md:mt-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.14)] hover:border-[#6485FF]/50 text-xs font-semibold text-[#9AA8BC] hover:text-[#F5F7FF] transition-all shadow-md group cursor-pointer"
+              className="mt-4 md:mt-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#36C5E8] hover:shadow-[0_0_20px_rgba(54,197,232,0.5),inset_0_0_8px_rgba(54,197,232,0.2)] text-xs font-semibold text-[#9AA8BC] hover:text-[#F5F7FF] transition-all shadow-md group cursor-pointer hover:scale-105"
               aria-label="Back to top"
             >
               <span>Back to Top</span>
-              <ArrowUp className="w-3.5 h-3.5 group-hover:-translate-y-0.5 transition-transform text-[#36C5E8]" />
+              <ArrowUp className="w-3.5 h-3.5 group-hover:-translate-y-0.5 transition-transform text-[#36C5E8] group-hover:shadow-[0_0_8px_#36C5E8]" />
             </button>
           </div>
 

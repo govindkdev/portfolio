@@ -57,20 +57,22 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #6485FF;
+  box-shadow: 0 0 12px rgba(100, 133, 255, 0.8);
 }
 
-/* Premium Minimal Cards */
+/* Neon Cards & Glowing Surfaces */
 .card-minimal {
   background-color: #111B2B;
   border: 1px solid rgba(148, 163, 184, 0.14);
   border-radius: 1rem;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .card-minimal:hover {
-  border-color: rgba(100, 133, 255, 0.4);
-  background-color: #132034;
-  transform: translateY(-2px);
+  border-color: rgba(100, 133, 255, 0.55);
+  background-color: #132238;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), 0 0 25px rgba(100, 133, 255, 0.28);
+  transform: translateY(-3px);
 }
 
 .card-elevated {
@@ -79,13 +81,110 @@
   border-radius: 1rem;
 }
 
+/* Neon Glow Borders & Box Shadows */
+.neon-glow-blue {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-blue:hover {
+  border-color: #6485FF !important;
+  box-shadow: 0 0 25px rgba(100, 133, 255, 0.45), 0 0 50px rgba(100, 133, 255, 0.2), inset 0 0 15px rgba(100, 133, 255, 0.12);
+  transform: translateY(-3px);
+}
+
+.neon-glow-purple {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-purple:hover {
+  border-color: #9475F5 !important;
+  box-shadow: 0 0 25px rgba(148, 117, 245, 0.45), 0 0 50px rgba(148, 117, 245, 0.2), inset 0 0 15px rgba(148, 117, 245, 0.12);
+  transform: translateY(-3px);
+}
+
+.neon-glow-cyan {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-cyan:hover {
+  border-color: #36C5E8 !important;
+  box-shadow: 0 0 25px rgba(54, 197, 232, 0.45), 0 0 50px rgba(54, 197, 232, 0.2), inset 0 0 15px rgba(54, 197, 232, 0.12);
+  transform: translateY(-3px);
+}
+
+.neon-glow-emerald {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-emerald:hover {
+  border-color: #10B981 !important;
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.45), 0 0 50px rgba(16, 185, 129, 0.2), inset 0 0 15px rgba(16, 185, 129, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Neon Text Shadows */
+.neon-text-blue {
+  text-shadow: 0 0 12px rgba(100, 133, 255, 0.6);
+}
+.neon-text-purple {
+  text-shadow: 0 0 12px rgba(148, 117, 245, 0.6);
+}
+.neon-text-cyan {
+  text-shadow: 0 0 12px rgba(54, 197, 232, 0.6);
+}
+.neon-text-emerald {
+  text-shadow: 0 0 12px rgba(16, 185, 129, 0.6);
+}
+
+/* Neon Buttons */
+.neon-btn-primary {
+  background: linear-gradient(135deg, #6485FF 0%, #4e73f8 100%);
+  box-shadow: 0 0 20px rgba(100, 133, 255, 0.35);
+  transition: all 0.3s ease;
+}
+.neon-btn-primary:hover {
+  box-shadow: 0 0 35px rgba(100, 133, 255, 0.75), 0 0 15px rgba(54, 197, 232, 0.5);
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.neon-btn-secondary {
+  background: #111B2B;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  transition: all 0.3s ease;
+}
+.neon-btn-secondary:hover {
+  border-color: #9475F5;
+  box-shadow: 0 0 30px rgba(148, 117, 245, 0.55), inset 0 0 12px rgba(148, 117, 245, 0.2);
+  transform: translateY(-2px);
+  color: #FFFFFF;
+}
+
+.neon-btn-outline {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  transition: all 0.3s ease;
+}
+.neon-btn-outline:hover {
+  border-color: #36C5E8;
+  box-shadow: 0 0 25px rgba(54, 197, 232, 0.5), inset 0 0 10px rgba(54, 197, 232, 0.18);
+  transform: translateY(-2px);
+  color: #FFFFFF;
+}
+
+/* Glowing Badges & Tags */
+.neon-tag-hover {
+  transition: all 0.25s ease;
+}
+.neon-tag-hover:hover {
+  border-color: #36C5E8;
+  box-shadow: 0 0 15px rgba(54, 197, 232, 0.4), inset 0 0 8px rgba(54, 197, 232, 0.15);
+  transform: translateY(-1.5px);
+  color: #FFFFFF;
+}
+
 /* Restrained ambient glow */
 .ambient-glow-blue {
-  background: radial-gradient(circle at 50% 50%, rgba(100, 133, 255, 0.08), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(100, 133, 255, 0.12), transparent 70%);
 }
 
 .ambient-glow-purple {
-  background: radial-gradient(circle at 50% 50%, rgba(148, 117, 245, 0.08), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(148, 117, 245, 0.12), transparent 70%);
 }
 
 /* Subtle Grid Pattern */
