@@ -12,8 +12,8 @@
   --color-ptext: #F5F7FF;
   --color-stext: #9AA8BC;
   --color-mtext: #64748B;
-  --color-border-subtle: rgba(148, 163, 184, 0.14);
-  --color-border-hover: rgba(100, 133, 255, 0.45);
+  --color-border-subtle: rgba(148, 163, 184, 0.16);
+  --color-border-hover: rgba(100, 133, 255, 0.55);
 
   --font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -22,7 +22,7 @@
 
 @layer base {
   * {
-    border-color: rgba(148, 163, 184, 0.14);
+    border-color: rgba(148, 163, 184, 0.16);
   }
   
   html {
@@ -44,147 +44,221 @@
   }
 }
 
-/* Custom Scrollbar */
+/* Custom High-Tech Scrollbar */
 ::-webkit-scrollbar {
-  width: 7px;
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
   background: #080B12;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1a2538;
+  background: #1b263b;
   border-radius: 4px;
+  border: 1px solid rgba(148, 163, 184, 0.1);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #6485FF;
-  box-shadow: 0 0 12px rgba(100, 133, 255, 0.8);
+  background: #3B82F6;
+  box-shadow: 0 0 15px #3B82F6, 0 0 30px rgba(59, 130, 246, 0.5);
 }
 
-/* Neon Cards & Glowing Surfaces */
+/* Base Neon Card Defaults */
 .card-minimal {
   background-color: #111B2B;
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.16);
   border-radius: 1rem;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .card-minimal:hover {
-  border-color: rgba(100, 133, 255, 0.55);
-  background-color: #132238;
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), 0 0 25px rgba(100, 133, 255, 0.28);
-  transform: translateY(-3px);
+  border-color: #3B82F6;
+  background-color: #142239;
+  box-shadow: 0 12px 35px -8px rgba(0, 0, 0, 0.7), 0 0 35px rgba(59, 130, 246, 0.45), inset 0 0 15px rgba(59, 130, 246, 0.15);
+  transform: translateY(-4px);
 }
 
 .card-elevated {
   background-color: #162235;
-  border: 1px solid rgba(148, 163, 184, 0.18);
+  border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 1rem;
 }
 
-/* Neon Glow Borders & Box Shadows */
+/* ========================================================
+   HIGH-IMPACT VIBRANT STATIC NEON GLOWS (HOVER & ACTIVE)
+   ======================================================== */
+
+/* 1. Electric Blue Neon */
 .neon-glow-blue {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-glow-blue:hover {
-  border-color: #6485FF !important;
-  box-shadow: 0 0 25px rgba(100, 133, 255, 0.45), 0 0 50px rgba(100, 133, 255, 0.2), inset 0 0 15px rgba(100, 133, 255, 0.12);
-  transform: translateY(-3px);
+  border-color: #3B82F6 !important;
+  background-color: #14233c !important;
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.6), 0 0 65px rgba(59, 130, 246, 0.3), inset 0 0 18px rgba(59, 130, 246, 0.18) !important;
+  transform: translateY(-4px);
 }
 
+/* 2. Cyber Purple Neon */
 .neon-glow-purple {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-glow-purple:hover {
-  border-color: #9475F5 !important;
-  box-shadow: 0 0 25px rgba(148, 117, 245, 0.45), 0 0 50px rgba(148, 117, 245, 0.2), inset 0 0 15px rgba(148, 117, 245, 0.12);
-  transform: translateY(-3px);
+  border-color: #8B5CF6 !important;
+  background-color: #1a1b38 !important;
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.6), 0 0 65px rgba(139, 92, 246, 0.3), inset 0 0 18px rgba(139, 92, 246, 0.18) !important;
+  transform: translateY(-4px);
 }
 
+/* 3. Radiant Aqua/Cyan Neon */
 .neon-glow-cyan {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-glow-cyan:hover {
-  border-color: #36C5E8 !important;
-  box-shadow: 0 0 25px rgba(54, 197, 232, 0.45), 0 0 50px rgba(54, 197, 232, 0.2), inset 0 0 15px rgba(54, 197, 232, 0.12);
-  transform: translateY(-3px);
+  border-color: #06B6D4 !important;
+  background-color: #0f2638 !important;
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.6), 0 0 65px rgba(6, 182, 212, 0.3), inset 0 0 18px rgba(6, 182, 212, 0.18) !important;
+  transform: translateY(-4px);
 }
 
+/* 4. Vivid Emerald Green Neon */
 .neon-glow-emerald {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-glow-emerald:hover {
   border-color: #10B981 !important;
-  box-shadow: 0 0 25px rgba(16, 185, 129, 0.45), 0 0 50px rgba(16, 185, 129, 0.2), inset 0 0 15px rgba(16, 185, 129, 0.12);
-  transform: translateY(-3px);
+  background-color: #0d2822 !important;
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.6), 0 0 65px rgba(16, 185, 129, 0.3), inset 0 0 18px rgba(16, 185, 129, 0.18) !important;
+  transform: translateY(-4px);
 }
 
-/* Neon Text Shadows */
+/* 5. Bright Amber/Yellow Neon */
+.neon-glow-amber {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-amber:hover {
+  border-color: #F59E0B !important;
+  background-color: #272113 !important;
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.6), 0 0 65px rgba(245, 158, 11, 0.3), inset 0 0 18px rgba(245, 158, 11, 0.18) !important;
+  transform: translateY(-4px);
+}
+
+/* ========================================================
+   NEON TEXT ILLUMINATION
+   ======================================================== */
 .neon-text-blue {
-  text-shadow: 0 0 12px rgba(100, 133, 255, 0.6);
+  text-shadow: 0 0 14px rgba(59, 130, 246, 0.8), 0 0 28px rgba(59, 130, 246, 0.4);
 }
 .neon-text-purple {
-  text-shadow: 0 0 12px rgba(148, 117, 245, 0.6);
+  text-shadow: 0 0 14px rgba(139, 92, 246, 0.8), 0 0 28px rgba(139, 92, 246, 0.4);
 }
 .neon-text-cyan {
-  text-shadow: 0 0 12px rgba(54, 197, 232, 0.6);
+  text-shadow: 0 0 14px rgba(6, 182, 212, 0.8), 0 0 28px rgba(6, 182, 212, 0.4);
 }
 .neon-text-emerald {
-  text-shadow: 0 0 12px rgba(16, 185, 129, 0.6);
+  text-shadow: 0 0 14px rgba(16, 185, 129, 0.8), 0 0 28px rgba(16, 185, 129, 0.4);
 }
 
-/* Neon Buttons */
+/* ========================================================
+   HIGH-POWER NEON BUTTONS
+   ======================================================== */
 .neon-btn-primary {
-  background: linear-gradient(135deg, #6485FF 0%, #4e73f8 100%);
-  box-shadow: 0 0 20px rgba(100, 133, 255, 0.35);
-  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #3B82F6 0%, #2563EB 50%, #1D4ED8 100%);
+  border: 1px solid rgba(147, 197, 253, 0.4);
+  box-shadow: 0 0 22px rgba(59, 130, 246, 0.45);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-btn-primary:hover {
-  box-shadow: 0 0 35px rgba(100, 133, 255, 0.75), 0 0 15px rgba(54, 197, 232, 0.5);
-  transform: translateY(-2px);
-  filter: brightness(1.1);
+  background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 50%, #2563EB 100%);
+  border-color: #93C5FD;
+  box-shadow: 0 0 45px rgba(59, 130, 246, 0.85), 0 0 85px rgba(6, 182, 212, 0.5), inset 0 0 15px rgba(255, 255, 255, 0.35);
+  transform: translateY(-3px) scale(1.02);
+  filter: brightness(1.15);
 }
 
 .neon-btn-secondary {
   background: #111B2B;
-  border: 1px solid rgba(148, 163, 184, 0.18);
-  transition: all 0.3s ease;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-btn-secondary:hover {
-  border-color: #9475F5;
-  box-shadow: 0 0 30px rgba(148, 117, 245, 0.55), inset 0 0 12px rgba(148, 117, 245, 0.2);
-  transform: translateY(-2px);
+  border-color: #8B5CF6;
+  background-color: #171836;
+  box-shadow: 0 0 35px rgba(139, 92, 246, 0.7), 0 0 60px rgba(139, 92, 246, 0.3), inset 0 0 15px rgba(139, 92, 246, 0.25);
+  transform: translateY(-3px) scale(1.02);
   color: #FFFFFF;
 }
 
 .neon-btn-outline {
-  border: 1px solid rgba(148, 163, 184, 0.18);
-  transition: all 0.3s ease;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: #0D1421;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-btn-outline:hover {
-  border-color: #36C5E8;
-  box-shadow: 0 0 25px rgba(54, 197, 232, 0.5), inset 0 0 10px rgba(54, 197, 232, 0.18);
-  transform: translateY(-2px);
+  border-color: #06B6D4;
+  background-color: #0f2436;
+  box-shadow: 0 0 35px rgba(6, 182, 212, 0.7), 0 0 60px rgba(6, 182, 212, 0.3), inset 0 0 15px rgba(6, 182, 212, 0.25);
+  transform: translateY(-3px) scale(1.02);
   color: #FFFFFF;
 }
 
-/* Glowing Badges & Tags */
+/* ========================================================
+   NEON BADGES, TAGS & INTERACTIVE PILLS
+   ======================================================== */
 .neon-tag-hover {
-  transition: all 0.25s ease;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .neon-tag-hover:hover {
-  border-color: #36C5E8;
-  box-shadow: 0 0 15px rgba(54, 197, 232, 0.4), inset 0 0 8px rgba(54, 197, 232, 0.15);
-  transform: translateY(-1.5px);
-  color: #FFFFFF;
+  border-color: #06B6D4 !important;
+  background-color: #0f2638 !important;
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.55), inset 0 0 10px rgba(6, 182, 212, 0.2) !important;
+  transform: translateY(-2px) scale(1.03);
+  color: #FFFFFF !important;
 }
 
-/* Restrained ambient glow */
+.neon-tag-blue:hover {
+  border-color: #3B82F6 !important;
+  background-color: #14233c !important;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.55), inset 0 0 10px rgba(59, 130, 246, 0.2) !important;
+  transform: translateY(-2px) scale(1.03);
+  color: #FFFFFF !important;
+}
+
+.neon-tag-purple:hover {
+  border-color: #8B5CF6 !important;
+  background-color: #1a1b38 !important;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.55), inset 0 0 10px rgba(139, 92, 246, 0.2) !important;
+  transform: translateY(-2px) scale(1.03);
+  color: #FFFFFF !important;
+}
+
+.neon-tag-emerald:hover {
+  border-color: #10B981 !important;
+  background-color: #0d2822 !important;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.55), inset 0 0 10px rgba(16, 185, 129, 0.2) !important;
+  transform: translateY(-2px) scale(1.03);
+  color: #FFFFFF !important;
+}
+
+.neon-tag-amber:hover {
+  border-color: #F59E0B !important;
+  background-color: #272113 !important;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.55), inset 0 0 10px rgba(245, 158, 11, 0.2) !important;
+  transform: translateY(-2px) scale(1.03);
+  color: #FFFFFF !important;
+}
+
+/* ========================================================
+   AMBIENT BACKGROUND LIGHTING
+   ======================================================== */
 .ambient-glow-blue {
-  background: radial-gradient(circle at 50% 50%, rgba(100, 133, 255, 0.12), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.18), transparent 70%);
 }
 
 .ambient-glow-purple {
-  background: radial-gradient(circle at 50% 50%, rgba(148, 117, 245, 0.12), transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.18), transparent 70%);
+}
+
+.ambient-glow-cyan {
+  background: radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.18), transparent 70%);
 }
 
 /* Subtle Grid Pattern */

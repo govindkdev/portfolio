@@ -29,14 +29,14 @@ import { skillCategories } from '../data/skills';
 import { GithubIcon } from './BrandIcons';
 
 export const Skills: React.FC = () => {
-  // Map string icon names to Lucide icon components
+  // Map string icon names to Lucide icon components with static vibrant neon colors
   const renderIcon = (name: string, accent: 'blue' | 'purple' | 'cyan') => {
     const iconColor = 
       accent === 'blue' 
-        ? 'text-[#6485FF]' 
+        ? 'text-[#60A5FA]' 
         : accent === 'purple' 
-        ? 'text-[#9475F5]' 
-        : 'text-[#36C5E8]';
+        ? 'text-[#A78BFA]' 
+        : 'text-[#22D3EE]';
     const iconClass = `w-4 h-4 sm:w-5 sm:h-5 ${iconColor}`;
 
     switch (name) {
@@ -69,28 +69,31 @@ export const Skills: React.FC = () => {
     switch (accent) {
       case 'purple':
         return {
-          pill: 'bg-[#9475F5]/15 border-[#9475F5]/50 text-[#9475F5] shadow-[0_0_12px_rgba(148,117,245,0.35)]',
-          dot: 'bg-[#9475F5] shadow-[0_0_8px_#9475F5]',
-          borderHover: 'hover:border-[#9475F5] hover:shadow-[0_0_25px_rgba(148,117,245,0.5),inset_0_0_12px_rgba(148,117,245,0.18)]',
-          iconBg: 'bg-[#9475F5]/15 border-[#9475F5]/40 text-[#9475F5] shadow-[0_0_10px_rgba(148,117,245,0.35)]',
-          cardHover: 'hover:border-[#9475F5]/70 hover:shadow-[0_0_35px_rgba(148,117,245,0.25)]',
+          pill: 'bg-[#8B5CF6]/20 border-[#8B5CF6]/50 text-[#A78BFA] shadow-[0_0_15px_rgba(139,92,246,0.4)]',
+          dot: 'bg-[#8B5CF6] shadow-[0_0_10px_#8B5CF6]',
+          borderHover: 'hover:border-[#8B5CF6] hover:shadow-[0_0_35px_rgba(139,92,246,0.65),inset_0_0_15px_rgba(139,92,246,0.25)] hover:bg-[#1a1b38]',
+          iconBg: 'bg-[#8B5CF6]/20 border-[#8B5CF6]/50 text-[#A78BFA] shadow-[0_0_15px_rgba(139,92,246,0.4)]',
+          cardHover: 'hover:border-[#8B5CF6] hover:shadow-[0_0_50px_rgba(139,92,246,0.35)]',
+          textHover: 'group-hover:text-white group-hover:drop-shadow-[0_0_10px_rgba(139,92,246,0.8)]',
         };
       case 'cyan':
         return {
-          pill: 'bg-[#36C5E8]/15 border-[#36C5E8]/50 text-[#36C5E8] shadow-[0_0_12px_rgba(54,197,232,0.35)]',
-          dot: 'bg-[#36C5E8] shadow-[0_0_8px_#36C5E8]',
-          borderHover: 'hover:border-[#36C5E8] hover:shadow-[0_0_25px_rgba(54,197,232,0.5),inset_0_0_12px_rgba(54,197,232,0.18)]',
-          iconBg: 'bg-[#36C5E8]/15 border-[#36C5E8]/40 text-[#36C5E8] shadow-[0_0_10px_rgba(54,197,232,0.35)]',
-          cardHover: 'hover:border-[#36C5E8]/70 hover:shadow-[0_0_35px_rgba(54,197,232,0.25)]',
+          pill: 'bg-[#06B6D4]/20 border-[#06B6D4]/50 text-[#22D3EE] shadow-[0_0_15px_rgba(6,182,212,0.4)]',
+          dot: 'bg-[#06B6D4] shadow-[0_0_10px_#06B6D4]',
+          borderHover: 'hover:border-[#06B6D4] hover:shadow-[0_0_35px_rgba(6,182,212,0.65),inset_0_0_15px_rgba(6,182,212,0.25)] hover:bg-[#0f2638]',
+          iconBg: 'bg-[#06B6D4]/20 border-[#06B6D4]/50 text-[#22D3EE] shadow-[0_0_15px_rgba(6,182,212,0.4)]',
+          cardHover: 'hover:border-[#06B6D4] hover:shadow-[0_0_50px_rgba(6,182,212,0.35)]',
+          textHover: 'group-hover:text-white group-hover:drop-shadow-[0_0_10px_rgba(6,182,212,0.8)]',
         };
       case 'blue':
       default:
         return {
-          pill: 'bg-[#6485FF]/15 border-[#6485FF]/50 text-[#6485FF] shadow-[0_0_12px_rgba(100,133,255,0.35)]',
-          dot: 'bg-[#6485FF] shadow-[0_0_8px_#6485FF]',
-          borderHover: 'hover:border-[#6485FF] hover:shadow-[0_0_25px_rgba(100,133,255,0.5),inset_0_0_12px_rgba(100,133,255,0.18)]',
-          iconBg: 'bg-[#6485FF]/15 border-[#6485FF]/40 text-[#6485FF] shadow-[0_0_10px_rgba(100,133,255,0.35)]',
-          cardHover: 'hover:border-[#6485FF]/70 hover:shadow-[0_0_35px_rgba(100,133,255,0.25)]',
+          pill: 'bg-[#3B82F6]/20 border-[#3B82F6]/50 text-[#60A5FA] shadow-[0_0_15px_rgba(59,130,246,0.4)]',
+          dot: 'bg-[#3B82F6] shadow-[0_0_10px_#3B82F6]',
+          borderHover: 'hover:border-[#3B82F6] hover:shadow-[0_0_35px_rgba(59,130,246,0.65),inset_0_0_15px_rgba(59,130,246,0.25)] hover:bg-[#14233c]',
+          iconBg: 'bg-[#3B82F6]/20 border-[#3B82F6]/50 text-[#60A5FA] shadow-[0_0_15px_rgba(59,130,246,0.4)]',
+          cardHover: 'hover:border-[#3B82F6] hover:shadow-[0_0_50px_rgba(59,130,246,0.35)]',
+          textHover: 'group-hover:text-white group-hover:drop-shadow-[0_0_10px_rgba(59,130,246,0.8)]',
         };
     }
   };
@@ -99,20 +102,20 @@ export const Skills: React.FC = () => {
     switch (status) {
       case 'Comfortable':
         return (
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/50 text-emerald-400 shrink-0 shadow-[0_0_10px_rgba(16,185,129,0.35)]">
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/50 text-emerald-400 shrink-0 shadow-[0_0_12px_rgba(16,185,129,0.4)]">
             Comfortable
           </span>
         );
       case 'Currently Learning':
         return (
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#9475F5]/20 border border-[#9475F5]/60 text-[#9475F5] shrink-0 font-medium shadow-[0_0_12px_rgba(148,117,245,0.4)]">
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#8B5CF6]/20 border border-[#8B5CF6]/60 text-[#A78BFA] shrink-0 font-medium shadow-[0_0_14px_rgba(139,92,246,0.5)]">
             Currently Learning
           </span>
         );
       case 'Familiar':
       default:
         return (
-          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#36C5E8]/15 border border-[#36C5E8]/50 text-[#36C5E8] shrink-0 shadow-[0_0_10px_rgba(54,197,232,0.35)]">
+          <span className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#06B6D4]/15 border border-[#06B6D4]/50 text-[#22D3EE] shrink-0 shadow-[0_0_12px_rgba(6,182,212,0.4)]">
             Familiar
           </span>
         );
@@ -122,36 +125,37 @@ export const Skills: React.FC = () => {
   return (
     <section id="skills" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-[#080B12]">
       <div className="max-w-7xl mx-auto">
-        
         {/* Section Header */}
         <div className="text-center md:text-left mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0D1421] border border-[rgba(148,163,184,0.18)] text-[#9475F5] text-xs font-mono mb-4 hover:border-[#9475F5] hover:shadow-[0_0_18px_rgba(148,117,245,0.45)] transition-all cursor-default">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#9475F5] shadow-[0_0_8px_#9475F5] animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0D1421] border border-[rgba(148,163,184,0.18)] text-[#60A5FA] text-xs font-mono mb-4 hover:border-[#3B82F6] hover:shadow-[0_0_24px_rgba(59,130,246,0.6)] hover:bg-[#14233c] transition-all cursor-default">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#3B82F6] shadow-[0_0_8px_#3B82F6] animate-pulse" />
             03. TECHNICAL SKILLS
           </div>
-          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold text-[#F5F7FF] tracking-tight hover:drop-shadow-[0_0_20px_rgba(148,117,245,0.35)] transition-all">
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold text-[#F5F7FF] tracking-tight hover:drop-shadow-[0_0_30px_rgba(59,130,246,0.5)] transition-all">
             Technical Skills
           </h2>
           <p className="mt-2 text-base text-[#9AA8BC] max-w-2xl">
-            Technologies &amp; Tools I Work With.
+            Organized Technical Competencies.
           </p>
 
-          {/* Honest Status Legend */}
-          <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-[#9AA8BC]">
-            <span className="font-mono text-xs uppercase tracking-wider text-[#9AA8BC]/70">Proficiency Standards:</span>
+          {/* Transparent Status Legend with Neon Glows */}
+          <div className="flex flex-wrap items-center gap-3 mt-4 text-xs font-mono">
+            <span className="text-[#9AA8BC]">Legend:</span>
             <div className="flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#10B981]" />
-              <span className="text-[#F5F7FF]">Comfortable</span>
-              <span className="text-[#9AA8BC]/60">(Daily use, hands-on projects)</span>
+              <span className="text-emerald-400">Comfortable</span>
+              <span className="text-[#9AA8BC]/60">(Production / Core)</span>
             </div>
+            <span className="text-[#9AA8BC]/40">&bull;</span>
             <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#36C5E8] shadow-[0_0_8px_#36C5E8]" />
-              <span className="text-[#F5F7FF]">Familiar</span>
-              <span className="text-[#9AA8BC]/60">(Understood &amp; applied in coursework)</span>
+              <span className="w-2 h-2 rounded-full bg-[#22D3EE] shadow-[0_0_8px_#06B6D4]" />
+              <span className="text-[#22D3EE]">Familiar</span>
+              <span className="text-[#9AA8BC]/60">(Academic / Practical)</span>
             </div>
+            <span className="text-[#9AA8BC]/40">&bull;</span>
             <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#9475F5] shadow-[0_0_8px_#9475F5]" />
-              <span className="text-[#F5F7FF]">Currently Learning</span>
+              <span className="w-2 h-2 rounded-full bg-[#A78BFA] shadow-[0_0_8px_#8B5CF6]" />
+              <span className="text-[#A78BFA]">Currently Learning</span>
               <span className="text-[#9AA8BC]/60">(Active DUCAT training)</span>
             </div>
           </div>
@@ -177,7 +181,7 @@ export const Skills: React.FC = () => {
                       <div className="flex items-center gap-2.5">
                         <span className={`w-2.5 h-2.5 rounded-full ${styles.dot}`} />
                         <span className="text-xs font-mono text-[#9AA8BC]">Category {category.categoryNumber}</span>
-                        <span className="text-xs text-[#9AA8BC]/50">•</span>
+                        <span className="text-xs text-[#9AA8BC]/50">&bull;</span>
                         <h3 className="text-lg sm:text-xl font-heading font-bold text-[#F5F7FF]">
                           {category.title}
                         </h3>
@@ -196,22 +200,22 @@ export const Skills: React.FC = () => {
                     {category.skills.map((skill, sIndex) => (
                       <motion.div
                         key={sIndex}
-                        whileHover={{ y: -3, scale: 1.02 }}
+                        whileHover={{ y: -4, scale: 1.03 }}
                         transition={{ duration: 0.2 }}
-                        className={`flex items-start gap-3 p-3 rounded-xl bg-[#0D1421]/90 border border-[rgba(148,163,184,0.16)] ${styles.borderHover} transition-all duration-300 group cursor-default`}
+                        className={`flex items-start gap-3 p-3.5 rounded-xl bg-[#0D1421]/90 border border-[rgba(148,163,184,0.16)] ${styles.borderHover} transition-all duration-300 group cursor-default`}
                       >
-                        <div className={`p-2 rounded-lg border shrink-0 ${styles.iconBg} transition-transform group-hover:scale-110 mt-0.5`}>
+                        <div className={`p-2.5 rounded-lg border shrink-0 ${styles.iconBg} transition-transform group-hover:scale-110 mt-0.5`}>
                           {renderIcon(skill.icon, category.accent)}
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className="flex items-center justify-between gap-1.5 mb-1">
-                            <span className="text-xs sm:text-sm font-semibold text-[#F5F7FF] group-hover:text-white group-hover:drop-shadow-[0_0_8px_rgba(100,133,255,0.6)] transition-all truncate">
+                            <span className={`text-xs sm:text-sm font-semibold text-[#F5F7FF] ${styles.textHover} transition-all truncate`}>
                               {skill.name}
                             </span>
                             {getStatusBadge(skill.status)}
                           </div>
                           {skill.description && (
-                            <p className="text-[11px] text-[#9AA8BC] group-hover:text-slate-300 leading-relaxed transition-colors">
+                            <p className="text-[11px] text-[#9AA8BC] group-hover:text-slate-200 leading-relaxed transition-colors">
                               {skill.description}
                             </p>
                           )}
@@ -226,14 +230,14 @@ export const Skills: React.FC = () => {
         </div>
 
         {/* Ethical Recruiter Guarantee Note with Neon Border on Hover */}
-        <div className="mt-10 p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#36C5E8] hover:shadow-[0_0_25px_rgba(54,197,232,0.35)] transition-all flex items-center justify-between flex-wrap gap-3 text-xs text-[#9AA8BC]">
+        <div className="mt-10 p-4 rounded-xl bg-[#0D1421] border border-[rgba(148,163,184,0.18)] hover:border-[#06B6D4] hover:shadow-[0_0_30px_rgba(6,182,212,0.45)] hover:bg-[#0f2638] transition-all flex items-center justify-between flex-wrap gap-3 text-xs text-[#9AA8BC]">
           <div className="flex items-center gap-2">
-            <BookOpen className="w-4 h-4 text-[#36C5E8] shadow-[0_0_8px_#36C5E8]" />
+            <BookOpen className="w-4 h-4 text-[#06B6D4] shadow-[0_0_8px_#06B6D4]" />
             <span>
               <strong className="text-[#F5F7FF]">Integrity Commitment:</strong> All skills reflect active computer science coursework at AKTU and hands-on training at DUCAT. No inflated percentages or simulated expertise.
             </span>
           </div>
-          <div className="flex items-center gap-1.5 font-mono text-[#36C5E8] text-[11px]">
+          <div className="flex items-center gap-1.5 font-mono text-[#06B6D4] text-[11px]">
             <CheckCircle2 className="w-3.5 h-3.5" />
             <span>Honest Evaluation</span>
           </div>

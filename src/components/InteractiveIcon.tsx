@@ -5,7 +5,7 @@ export type IconVariant =
   | 'github' 
   | 'linkedin' 
   | 'email' 
-  | 'phone'
+  | 'phone' 
   | 'nav' 
   | 'action' 
   | 'cyan' 
@@ -48,89 +48,89 @@ export const InteractiveIcon: React.FC<InteractiveIconProps> = ({
   const [ripples, setRipples] = useState<Ripple[]>([]);
   const [isClicked, setIsClicked] = useState(false);
 
-  // Variant-specific glow, hover, and ripple styles
+  // Variant-specific glow, hover, and ripple styles with intense static neon colors
   const getVariantStyles = (v: IconVariant) => {
     switch (v) {
       case 'github':
         return {
           text: 'text-slate-200 hover:text-white',
-          border: 'border-slate-700/80 hover:border-blue-400/60',
-          bg: 'bg-slate-900/80 hover:bg-slate-800/90',
-          glow: 'hover:shadow-[0_0_20px_rgba(59,130,246,0.35)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(59,130,246,0.6)]',
+          border: 'border-slate-700/80 hover:border-[#3B82F6]',
+          bg: 'bg-slate-900/90 hover:bg-[#14233c]',
+          glow: 'hover:shadow-[0_0_28px_rgba(59,130,246,0.65),inset_0_0_12px_rgba(59,130,246,0.2)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(59,130,246,0.85)]',
           rippleBg: 'bg-blue-500/40',
         };
       case 'linkedin':
         return {
           text: 'text-[#38bdf8] hover:text-white',
-          border: 'border-sky-800/60 hover:border-sky-400/70',
-          bg: 'bg-sky-950/40 hover:bg-sky-900/60',
-          glow: 'hover:shadow-[0_0_20px_rgba(14,165,233,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(14,165,233,0.6)]',
+          border: 'border-sky-800/70 hover:border-[#0284c7]',
+          bg: 'bg-sky-950/40 hover:bg-[#0c2e4e]',
+          glow: 'hover:shadow-[0_0_28px_rgba(14,165,233,0.7),inset_0_0_12px_rgba(14,165,233,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(14,165,233,0.9)]',
           rippleBg: 'bg-sky-500/45',
         };
       case 'email':
         return {
-          text: 'text-purple-300 hover:text-white',
-          border: 'border-purple-800/60 hover:border-purple-400/70',
-          bg: 'bg-purple-950/40 hover:bg-purple-900/60',
-          glow: 'hover:shadow-[0_0_20px_rgba(139,92,246,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(139,92,246,0.65)]',
+          text: 'text-[#c084fc] hover:text-white',
+          border: 'border-purple-800/70 hover:border-[#8B5CF6]',
+          bg: 'bg-purple-950/40 hover:bg-[#27174a]',
+          glow: 'hover:shadow-[0_0_28px_rgba(139,92,246,0.7),inset_0_0_12px_rgba(139,92,246,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(139,92,246,0.9)]',
           rippleBg: 'bg-purple-500/45',
         };
       case 'phone':
         return {
           text: 'text-emerald-400 hover:text-white',
-          border: 'border-emerald-800/60 hover:border-emerald-400/70',
-          bg: 'bg-emerald-950/40 hover:bg-emerald-900/60',
-          glow: 'hover:shadow-[0_0_20px_rgba(16,185,129,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(16,185,129,0.65)]',
+          border: 'border-emerald-800/70 hover:border-[#10B981]',
+          bg: 'bg-emerald-950/40 hover:bg-[#0c2f25]',
+          glow: 'hover:shadow-[0_0_28px_rgba(16,185,129,0.7),inset_0_0_12px_rgba(16,185,129,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(16,185,129,0.9)]',
           rippleBg: 'bg-emerald-500/40',
         };
       case 'nav':
         return {
           text: 'text-slate-300 hover:text-white',
-          border: 'border-slate-800 hover:border-blue-500/50',
-          bg: 'bg-slate-900/60 hover:bg-blue-950/50',
-          glow: 'hover:shadow-[0_0_15px_rgba(59,130,246,0.3)]',
-          activeGlow: 'shadow-[0_0_20px_rgba(139,92,246,0.5)]',
+          border: 'border-slate-800 hover:border-[#3B82F6]',
+          bg: 'bg-slate-900/70 hover:bg-[#14233c]',
+          glow: 'hover:shadow-[0_0_25px_rgba(59,130,246,0.65)]',
+          activeGlow: 'shadow-[0_0_30px_rgba(139,92,246,0.7)]',
           rippleBg: 'bg-gradient-to-r from-blue-500/35 to-purple-500/35',
         };
       case 'action':
         return {
           text: 'text-cyan-300 hover:text-white',
-          border: 'border-cyan-800/60 hover:border-cyan-400/70',
-          bg: 'bg-cyan-950/40 hover:bg-cyan-900/60',
-          glow: 'hover:shadow-[0_0_20px_rgba(34,211,238,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(34,211,238,0.6)]',
+          border: 'border-cyan-800/70 hover:border-[#06B6D4]',
+          bg: 'bg-cyan-950/40 hover:bg-[#0a2f3d]',
+          glow: 'hover:shadow-[0_0_28px_rgba(6,182,212,0.7),inset_0_0_12px_rgba(6,182,212,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(6,182,212,0.9)]',
           rippleBg: 'bg-cyan-400/40',
         };
       case 'purple':
         return {
-          text: 'text-purple-300 hover:text-purple-100',
-          border: 'border-purple-800/60 hover:border-purple-400',
-          bg: 'bg-purple-950/40 hover:bg-purple-900/50',
-          glow: 'hover:shadow-[0_0_20px_rgba(139,92,246,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(139,92,246,0.6)]',
+          text: 'text-purple-300 hover:text-white',
+          border: 'border-purple-800/70 hover:border-[#8B5CF6]',
+          bg: 'bg-purple-950/40 hover:bg-[#27174a]',
+          glow: 'hover:shadow-[0_0_28px_rgba(139,92,246,0.7),inset_0_0_12px_rgba(139,92,246,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(139,92,246,0.9)]',
           rippleBg: 'bg-purple-500/40',
         };
       case 'cyan':
         return {
-          text: 'text-cyan-300 hover:text-cyan-100',
-          border: 'border-cyan-800/60 hover:border-cyan-400',
-          bg: 'bg-cyan-950/40 hover:bg-cyan-900/50',
-          glow: 'hover:shadow-[0_0_20px_rgba(34,211,238,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(34,211,238,0.6)]',
+          text: 'text-cyan-300 hover:text-white',
+          border: 'border-cyan-800/70 hover:border-[#06B6D4]',
+          bg: 'bg-cyan-950/40 hover:bg-[#0a2f3d]',
+          glow: 'hover:shadow-[0_0_28px_rgba(6,182,212,0.7),inset_0_0_12px_rgba(6,182,212,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(6,182,212,0.9)]',
           rippleBg: 'bg-cyan-400/40',
         };
       case 'blue':
       default:
         return {
-          text: 'text-blue-400 hover:text-blue-200',
-          border: 'border-blue-800/60 hover:border-blue-400',
-          bg: 'bg-blue-950/40 hover:bg-blue-900/50',
-          glow: 'hover:shadow-[0_0_20px_rgba(59,130,246,0.4)]',
-          activeGlow: 'shadow-[0_0_25px_rgba(59,130,246,0.6)]',
+          text: 'text-blue-400 hover:text-white',
+          border: 'border-blue-800/70 hover:border-[#3B82F6]',
+          bg: 'bg-blue-950/40 hover:bg-[#14233c]',
+          glow: 'hover:shadow-[0_0_28px_rgba(59,130,246,0.7),inset_0_0_12px_rgba(59,130,246,0.25)]',
+          activeGlow: 'shadow-[0_0_35px_rgba(59,130,246,0.9)]',
           rippleBg: 'bg-blue-500/40',
         };
     }
@@ -252,7 +252,7 @@ export const InteractiveIcon: React.FC<InteractiveIconProps> = ({
         aria-label={ariaLabel}
         title={title || ariaLabel}
         className={commonClass}
-        whileHover={{ scale: 1.05 }}
+        whileHover={{ scale: 1.1, y: -2 }}
         whileTap={{ scale: 0.94 }}
       >
         {content}
@@ -268,7 +268,7 @@ export const InteractiveIcon: React.FC<InteractiveIconProps> = ({
       title={title || ariaLabel}
       disabled={disabled}
       className={commonClass}
-      whileHover={{ scale: 1.05 }}
+      whileHover={{ scale: 1.1, y: -2 }}
       whileTap={{ scale: 0.94 }}
     >
       {content}
